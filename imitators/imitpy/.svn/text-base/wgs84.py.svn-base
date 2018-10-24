@@ -1,0 +1,33 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Mon Aug 18 17:02:38 2014
+
+@author: Elijah
+"""
+
+#import mpl_toolkits.basemap.pyproj as pyproj # Import the pyproj module
+# 
+#p = pyproj.Proj(proj='utm', zone=32, ellps='WGS84')
+#x,y = p(7.8509671, 47.9941214)
+#print x,y
+#print p(x,y,inverse=True)\
+
+import utm
+
+
+tmp, x, y = utm.LLtoUTM(23, 71, 41)
+print tmp
+
+for i in xrange(0, 10):
+    print utm.UTMtoLL(23, y, x, tmp)
+    x += 0.514*3600
+    y += 0.514*3600
+
+print utm.UTMtoLL(23, y, x, tmp)
+#zone, easting, northing = LLtoUTM(23, location.get_lat(), location.get_lon()) 
+#
+#topUTM = northing + error
+#bottomUTM = northing - error
+#leftUTM = easting - error
+#rightUTM = easting + error
+#left, top = UTMtoLL(23, leftUTM, topUTM, zone)

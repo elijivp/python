@@ -1,0 +1,4 @@
+[KEYS]
+key = <i
+REPLY = 1<iii
+SDASD = 2<iiif

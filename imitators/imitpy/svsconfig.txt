@@ -1,0 +1,114 @@
+[IMC_new_rgn]
+
+latitude = 73.0
+
+longitude = 28.0
+
+length_east = 100.0
+
+length_south = 100.0
+
+problem = 1
+
+
+
+[IMC_apriori_data#0]
+
+latitude = 72.5
+
+longitude = 30.486
+
+depth = 0.0
+
+bearing = 0.0
+
+velocity = 2.0
+
+ind = 0
+
+ind_net = 0
+
+db_id = 2
+
+tgt_rel = 1
+
+
+
+[IMC_apriori_data#1]
+
+latitude = 72.5
+
+longitude = 30.3537
+
+depth = 0.0
+
+bearing = 1.0
+
+velocity = 1.0
+
+ind = 1
+
+ind_net = 0
+
+db_id = 3
+
+tgt_rel = 1
+
+
+
+[IMC_apriori_data#2]
+
+latitude = 72.5
+
+longitude = 31.015
+
+depth = 0.0
+
+bearing = 1.0
+
+velocity = 1.0
+
+ind = 2
+
+ind_net = 0
+
+db_id = 4
+
+tgt_rel = 1
+
+
+
+[IMC_apriori_data#3]
+
+latitude = 72.35
+
+longitude = 29.4
+
+depth = 0.0
+
+bearing = 1.0
+
+velocity = 1.0
+
+ind = 3
+
+ind_net = 0
+
+db_id = 5
+
+tgt_rel = 2
+
+
+
+[FINISH]
+
+time_in_real = 50000
+
+time_in_model = 1500
+
+wait_for_precalc = True
+
+iterations = 10
+
+
+

@@ -1,0 +1,35 @@
+from struct import *
+from math import sqrt
+
+inname = "C:\\Elijah System\\TEMP\\p3_carrier.bin"
+outname = "C:\\Elijah System\\TEMP\\p3_carrier.txt"
+
+iters = 1
+arrs = 15
+smpls = 171
+cmplx = 1
+sof = 4
+
+file = open(inname, "rb")
+data = file.read(iters*arrs*smpls*cmplx*sof)
+
+total = iters*arrs*smpls
+print 'total data size = ' + str(total) + ' x ' + str(sof*cmplx) + '. Size of data = ' + str(len(data))
+
+upkstring = str(total*cmplx) + 'f'
+upk = unpack(upkstring, data)
+
+file.close()
+
+fout = open(outname, "w")
+for i in range(0, iters):
+    for j in range(0,arrs):
+        for k in range (0, smpls):
+            for l in range (0, cmplx):
+                cur = upk[i*arrs*smpls*cmplx + j*smpls*cmplx + k*cmplx + l]
+                fout.write(str(cur))
+                fout.write('\n')
+fout.close()
+
+#print upk[0]
+print 'FINISHED'

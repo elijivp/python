@@ -1,0 +1,1 @@
+<html><body>You are being <a href="https://raw.githubusercontent.com/radi8/Morse/master/mvg.py">redirected</a>.</body></html>

@@ -1,0 +1,32 @@
+﻿[CTRL#0]
+
+i#code = 1
+
+i_workstate = 1
+
+i_rru = 1
+
+i_freqcontrol = 10000
+
+i_эталон = 1
+
+i_длительность = 1
+
+i_мощность = 1
+
+i_шкала = 1
+
+
+
+[CTRL#1]
+
+i_workstate = 2
+
+i_эталон = 2
+
+
+
+[CTRL#2]
+
+
+

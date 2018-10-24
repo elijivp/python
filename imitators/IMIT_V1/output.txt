@@ -1,0 +1,34 @@
+[CTRL#0]
+
+i#code = 1
+
+i_workstate = 1
+
+i_rru = 1
+
+i_pkgcount = 1
+
+i_freqcontrol = 10000
+
+i_etalon = 1
+
+i_dlitelnost = 1
+
+i_moshnost = 1
+
+i_shkala = 1
+
+
+
+[CTRL#1]
+
+i_workstate = 2
+
+
+
+[CTRL#2]
+
+i_workstate = 2
+
+
+
