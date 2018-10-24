@@ -17,3 +17,6 @@ def f2(a, b):
     
 thr1 = start_new_thread(f1, (1, 'ololo'))
 thr2 = start_new_thread(f2, (2, 'ololo'))
+
+
+sleep(2)
