@@ -18,7 +18,3 @@ while True:
 print total, 'floats; ', len(means), 'records.'
 print means
 f.close()
-
-
-
-
