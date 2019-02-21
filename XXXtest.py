@@ -1,16 +1,26 @@
-#!/usr/bin/python
-# print __name__
-# print "hello world! 1"
+import itertools as it
 
-def testfunc(num, *a):
-    print num
-    a = a + (3333,)
-    print a
+from collections import namedtuple
 
-a = 2
-b = a
-c = 2
+Ct = namedtuple('contrter', 'a b c')
 
-print a==b, a==c, b==c
-print a is b, a is c, b is c
-print 'hello world'
+ct1 = Ct(3, 2, 2)
+print ct1
+
+a = ct1
+print a.a, a.b
+
+
+# for i in it.count(100):
+
+# j = 0
+# for i in it.cycle(xrange(2,20)):
+#   print i
+#   if j > 120:
+#     break
+#   j += 1
+
+# for i in it.tee(it.repeat(3, 2), 2):
+#   for j in i:
+#     print j
+
