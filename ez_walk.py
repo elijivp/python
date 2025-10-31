@@ -1,24 +1,25 @@
 import os
-import shutil
+import itertools
 
-PREFIX = "/home/elijah/Projects/bsdraw/palettes/advanced"
+PREFIX = "/home/elijah/projects/owner/bsdraw/palettes/advanced"
 MASK = None
-dthree = os.walk(PREFIX)
-OUTFILE = "/home/elijah/Projects/Python/ez_walkdir.txt"
 
+OUTFILE = "/home/elijah/Projects/Python/ez_walkdir.txt"
+PATH_EXT = (True, True, True)
 
 ffs = []
-for (path, dirs, files) in dthree:
+for (path, dirs, files) in os.walk(PREFIX):
   # print(path, dirs, files)
   for f in files:
     originname, ext = os.path.splitext(f)
     if MASK is not None:
       if ext not in MASK:
         continue
-    ffs.append(originname + "\n")
+    result = "".join(itertools.compress([path + "/", originname, ext], PATH_EXT))
+    ffs.append(result)
     # print originname, "...", ext
 
-# print ffs
+print (ffs)
 
-with open(OUTFILE, "w+") as o:
-  o.writelines(ffs)
+# with open(OUTFILE, "w+") as o:
+#   o.write("\n".join(ffs))
